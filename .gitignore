@@ -1,0 +1,8 @@
+*.o
+connect_four
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
