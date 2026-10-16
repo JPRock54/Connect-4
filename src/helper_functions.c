@@ -182,6 +182,7 @@ int unsigned_integer_input(char *message, unsigned int *integer) {
         errno = 0; 
         temp_val = strtoul(buffer, &endptr, 10);
 
+        // Input Validation
         if (endptr == buffer || (*endptr != '\n' && *endptr != '\0')) {
             printf("Invalid Input! Please enter numbers only.\n\n");
             return 1;
