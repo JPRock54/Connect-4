@@ -1,7 +1,7 @@
 #ifndef HELPER_FUNCTIONS_H
 #define HELPER_FUNCTIONS_H
 
-#include <stddef.h> // Required for size_t in the string function
+#include <stddef.h> 
 
 int integer_input(char *message, int *integer);
 int long_input(char *message, long *integer);
