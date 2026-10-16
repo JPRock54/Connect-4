@@ -3,7 +3,7 @@ CC = gcc
 CFLAGS = -Wall -Wextra -std=c99 -Iinclude
 
 # Project files
-SRC = src/main.c src/board.c src/game.c
+SRC = src/main.c src/board.c src/game.c src/helper_functions.c
 OBJ = $(SRC:.c=.o)
 TARGET = connect_four
 
